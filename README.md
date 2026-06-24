@@ -86,3 +86,9 @@ Two methods are used:
 ---
 
 ⭐ If you found this project useful, give it a star on GitHub!
+
+Development Note
+This project was built with AI assistance (Claude) for code structure 
+and logic design. I implemented it on my system, tested it, and 
+understood the underlying logic (readiness score calculation, ML model, 
+and recommendation system).
